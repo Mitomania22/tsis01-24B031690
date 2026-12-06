@@ -5,42 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Personal website of Insar, Information Systems Student at KBTU">
     <title>Insar | Information Systems Student at KBTU</title>
-    <!-- Tailwind CSS for professional, responsive styling -->
+    
+    <!-- Tailwind CSS for utility classes -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        /* Custom subtle animations for a professional feel */
-        .fade-in { animation: fadeIn 0.5s ease-in-out; }
-        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-    </style>
+    
+    <!-- Custom styles (separated for maintainability) -->
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
 
     <!-- Navigation & Language Switcher -->
-    <header class="bg-white shadow-sm sticky top-0 z-50">
+    <header class="bg-white/95 backdrop-blur-sm shadow-sm sticky top-0 z-50">
         <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
             <h1 class="text-xl font-bold text-slate-900 tracking-tight">Insar</h1>
             <nav class="flex gap-2">
-                <button onclick="setLanguage('kk')" class="lang-btn px-3 py-1 rounded-md text-sm font-medium hover:bg-slate-100 transition" data-lang="kk">Қазақша</button>
-                <button onclick="setLanguage('ru')" class="lang-btn px-3 py-1 rounded-md text-sm font-medium hover:bg-slate-100 transition" data-lang="ru">Русский</button>
-                <button onclick="setLanguage('en')" class="lang-btn px-3 py-1 rounded-md text-sm font-medium bg-slate-800 text-white hover:bg-slate-700 transition" data-lang="en">English</button>
+                <button onclick="setLanguage('kk')" aria-label="Switch language to Kazakh" class="lang-btn px-3 py-1 rounded-md text-sm font-medium hover:bg-slate-100 transition" data-lang="kk">Қазақша</button>
+                <button onclick="setLanguage('ru')" aria-label="Switch language to Russian" class="lang-btn px-3 py-1 rounded-md text-sm font-medium hover:bg-slate-100 transition" data-lang="ru">Русский</button>
+                <button onclick="setLanguage('en')" aria-label="Switch language to English" class="lang-btn px-3 py-1 rounded-md text-sm font-medium bg-slate-800 text-white hover:bg-slate-700 transition" data-lang="en">English</button>
             </nav>
         </div>
     </header>
 
-    <main class="max-w-4xl mx-auto px-4 py-12 space-y-16 fade-in">
+    <main class="max-w-4xl mx-auto px-4 py-12 space-y-16">
 
-        <!-- Hero Section -->
-        <section class="text-center space-y-4">
-            <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900" data-i18n="hero_name">Hello, I'm Insar.</h2>
-            <p class="text-xl text-slate-600 font-medium" data-i18n="hero_title">Information Systems Student at KBTU</p>
-            <p class="max-w-2xl mx-auto text-slate-600 leading-relaxed" data-i18n="hero_about">
-                I'm a third-year student interested in Machine Learning, Data Science, and technology-driven solutions. I enjoy exploring geography, playing table tennis, and continuously learning new things.
-            </p>
+        <!-- Hero Section WITH BACKGROUND IMAGE -->
+        <section class="hero-bg relative -mx-4 md:-mx-8 lg:-mx-32 px-4 md:px-8 lg:px-32 py-20 md:py-28 rounded-xl overflow-hidden text-center space-y-4">
+            <div class="relative z-10 space-y-4">
+                <h2 class="text-4xl md:text-6xl font-extrabold text-white drop-shadow-lg" data-i18n="hero_name">Hello, I'm Insar</h2>
+                <p class="text-xl md:text-2xl text-blue-100 font-medium drop-shadow" data-i18n="hero_title">Information Systems Student at KBTU</p>
+                <p class="max-w-2xl mx-auto text-blue-50 leading-relaxed drop-shadow" data-i18n="hero_about">
+                    I'm a third-year student interested in Machine Learning, Data Science, and technology-driven solutions. I enjoy exploring geography, playing table tennis, and continuously learning new things.
+                </p>
+                <div class="pt-4">
+                    <a href="#contact" class="btn-hover inline-block px-6 py-3 bg-white text-blue-700 rounded-lg font-semibold shadow-lg">
+                        <span data-i18n="hero_cta">Get in Touch</span>
+                    </a>
+                </div>
+            </div>
         </section>
 
         <!-- Education & Subjects -->
-        <section class="grid md:grid-cols-2 gap-8">
-            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+        <section class="grid md:grid-cols-2 gap-8 animate-on-scroll">
+            <div class="card-hover bg-white p-6 rounded-xl shadow-sm border border-slate-100">
                 <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
                     <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
                     <span data-i18n="edu_title">Education</span>
@@ -52,7 +58,7 @@
                 </ul>
             </div>
 
-            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+            <div class="card-hover bg-white p-6 rounded-xl shadow-sm border border-slate-100">
                 <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
                     <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                     <span data-i18n="subjects_title">Completed Subjects</span>
@@ -66,17 +72,18 @@
         </section>
 
         <!-- Skills & Projects -->
-        <section>
+        <section class="animate-on-scroll">
             <h3 class="text-2xl font-bold text-slate-900 mb-6" data-i18n="skills_projects_title">Skills & Projects</h3>
-            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 space-y-6">
+            <div class="card-hover bg-white p-6 rounded-xl shadow-sm border border-slate-100 space-y-6">
                 <div>
-                    <h4 class="font-semibold text-slate-900 mb-2" data-i18n="skills_subtitle">Technical Skills</h4>
+                    <h4 class="font-semibold text-slate-900 mb-3" data-i18n="skills_subtitle">Technical Skills</h4>
                     <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium">Python</span>
-                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium">SQL</span>
-                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium">Pandas / NumPy</span>
-                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium">Git & GitHub</span>
-                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium">HTML / CSS</span>
+                        <span class="skill-badge px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium cursor-default">Python</span>
+                        <span class="skill-badge px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium cursor-default">SQL</span>
+                        <span class="skill-badge px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium cursor-default">Pandas / NumPy</span>
+                        <span class="skill-badge px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium cursor-default">Git & GitHub</span>
+                        <span class="skill-badge px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium cursor-default">HTML / CSS</span>
+                        <span class="skill-badge px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm font-medium cursor-default">Machine Learning</span>
                     </div>
                 </div>
                 <div>
@@ -87,8 +94,8 @@
         </section>
 
         <!-- Interests & Achievements -->
-        <section class="grid md:grid-cols-2 gap-8">
-            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+        <section class="grid md:grid-cols-2 gap-8 animate-on-scroll">
+            <div class="card-hover bg-white p-6 rounded-xl shadow-sm border border-slate-100">
                 <h3 class="text-lg font-bold text-slate-900 mb-4" data-i18n="hobbies_title">Hobbies & Activities</h3>
                 <ul class="space-y-3 text-slate-600">
                     <li class="flex items-start gap-2">
@@ -106,15 +113,15 @@
                 </ul>
             </div>
 
-            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+            <div class="card-hover bg-white p-6 rounded-xl shadow-sm border border-slate-100">
                 <h3 class="text-lg font-bold text-slate-900 mb-4" data-i18n="achievements_title">Achievements</h3>
                 <ul class="space-y-3 text-slate-600">
                     <li class="flex items-start gap-2">
-                        <span class="text-yellow-500 mt-1">★</span>
+                        <span class="text-yellow-500 mt-1 star-pulse">★</span>
                         <span data-i18n="ach_tt">Advanced level (rating 300) in Table Tennis.</span>
                     </li>
                     <li class="flex items-start gap-2">
-                        <span class="text-yellow-500 mt-1">★</span>
+                        <span class="text-yellow-500 mt-1 star-pulse">★</span>
                         <span data-i18n="ach_chess">First-class chess rating.</span>
                     </li>
                 </ul>
@@ -122,7 +129,7 @@
         </section>
 
         <!-- Future Plans -->
-        <section class="bg-slate-900 text-white p-8 rounded-xl shadow-md">
+        <section class="animate-on-scroll bg-slate-900 text-white p-8 rounded-xl shadow-md card-hover">
             <h3 class="text-xl font-bold mb-3" data-i18n="future_title">Future Plans</h3>
             <p class="text-slate-300 leading-relaxed" data-i18n="future_desc">
                 My goal is to build a career in Machine Learning or Data Science. I want to strengthen my programming, analytical, and problem-solving skills, and learn how to develop intelligent solutions using data.
@@ -130,20 +137,19 @@
         </section>
 
         <!-- Contact & Privacy -->
-        <section class="space-y-6">
-            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+        <section id="contact" class="space-y-6 animate-on-scroll">
+            <div class="card-hover bg-white p-6 rounded-xl shadow-sm border border-slate-100">
                 <h3 class="text-lg font-bold text-slate-900 mb-4" data-i18n="contact_title">Contact</h3>
                 <p class="text-slate-600 mb-4 text-sm" data-i18n="contact_desc">Write to me using the button below; it will open your default email app. I do not publish my phone number or home address for privacy reasons.</p>
                 <div class="flex flex-wrap gap-4">
-                    <a href="mailto:your.email@kbtu.kz" class="inline-flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition font-medium">
+                    <a href="mailto:your.email@kbtu.kz" class="btn-hover inline-flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-lg font-medium">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                         <span data-i18n="contact_email_btn">Send Email</span>
                     </a>
-                    <!-- Replace # with your actual profile links -->
-                    <a href="#" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 border border-slate-300 text-slate-700 rounded-lg hover:bg-slate-50 transition font-medium">
+                    <a href="#" target="_blank" class="btn-hover inline-flex items-center gap-2 px-4 py-2 border border-slate-300 text-slate-700 rounded-lg font-medium">
                         GitHub
                     </a>
-                    <a href="#" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 border border-slate-300 text-slate-700 rounded-lg hover:bg-slate-50 transition font-medium">
+                    <a href="#" target="_blank" class="btn-hover inline-flex items-center gap-2 px-4 py-2 border border-slate-300 text-slate-700 rounded-lg font-medium">
                         LinkedIn
                     </a>
                 </div>
@@ -158,13 +164,31 @@
 
     </main>
 
-    <!-- Language Switching Logic -->
     <script>
+        // ===== SCROLL ANIMATION OBSERVER =====
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // ===== LANGUAGE SWITCHING =====
         const translations = {
             en: {
-                hero_name: "Hello, I'm Insar.",
+                hero_name: "Hello, I'm Insar",
                 hero_title: "Information Systems Student at KBTU",
                 hero_about: "I'm a third-year student interested in Machine Learning, Data Science, and technology-driven solutions. I enjoy exploring geography, playing table tennis, and continuously learning new things.",
+                hero_cta: "Get in Touch",
                 edu_title: "Education",
                 edu_uni: "University:",
                 edu_uni_val: "Kazakh-British Technical University (KBTU)",
@@ -199,9 +223,10 @@
                 privacy_desc: "This site stores only your language choice in your browser. The contact button opens your local email client and sends nothing to a server. No tracking, analytics, or cookies are used."
             },
             ru: {
-                hero_name: "Привет, я Инсар.",
+                hero_name: "Привет, я Инсар",
                 hero_title: "Студент направления «Информационные системы» в КБТУ",
                 hero_about: "Я студент 3-го курса, интересующийся машинным обучением, наукой о данных и технологическими решениями. В свободное время изучаю географию, играю в настольный теннис и постоянно учусь новому.",
+                hero_cta: "Связаться со мной",
                 edu_title: "Образование",
                 edu_uni: "Университет:",
                 edu_uni_val: "Казахстанско-Британский технический университет (КБТУ)",
@@ -236,9 +261,10 @@
                 privacy_desc: "Этот сайт сохраняет в браузере только выбранный вами язык. Кнопка контакта открывает ваш локальный почтовый клиент и ничего не отправляет на сервер. Трекинг, аналитика и файлы cookie не используются."
             },
             kk: {
-                hero_name: "Сәлем, мен Инсармын.",
+                hero_name: "Сәлем, мен Инсармын",
                 hero_title: "КБТУ-дың \"Ақпараттық жүйелер\" мамандығының студенті",
                 hero_about: "Машиналық оқыту, деректер ғылымы және технологиялық шешімдерге қызығатын 3-курс студентімін. Бос уақытымда географияны зерттеуді, үстел теннисін ойнауды және үнемі жаңа нәрселерді үйренуді ұнатамын.",
+                hero_cta: "Байланысу",
                 edu_title: "Білім",
                 edu_uni: "Университет:",
                 edu_uni_val: "Қазақстан-Британ техникалық университеті (КБТУ)",
@@ -275,18 +301,13 @@
         };
 
         function setLanguage(lang) {
-            // Update HTML lang attribute for accessibility
             document.documentElement.lang = lang;
-            
-            // Update all elements with data-i18n attribute
             document.querySelectorAll('[data-i18n]').forEach(element => {
                 const key = element.getAttribute('data-i18n');
                 if (translations[lang][key]) {
                     element.textContent = translations[lang][key];
                 }
             });
-
-            // Update button styles to show active language
             document.querySelectorAll('.lang-btn').forEach(btn => {
                 if (btn.dataset.lang === lang) {
                     btn.classList.add('bg-slate-800', 'text-white');
@@ -296,12 +317,9 @@
                     btn.classList.add('hover:bg-slate-100');
                 }
             });
-
-            // Save preference to localStorage
             localStorage.setItem('preferredLang', lang);
         }
 
-        // Initialize language on load
         document.addEventListener('DOMContentLoaded', () => {
             const savedLang = localStorage.getItem('preferredLang') || 'en';
             setLanguage(savedLang);
