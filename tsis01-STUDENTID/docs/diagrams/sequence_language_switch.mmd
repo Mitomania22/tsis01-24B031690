@@ -1,7 +1,0 @@
-sequenceDiagram
-  Visitor->>UI: click lang-ru
-  UI->>app.js: setLang("ru")
-  app.js->>i18n/ru.json: fetch
-  i18n/ru.json-->>app.js: dictionary
-  app.js->>DOM: update text, title, html lang
-  app.js->>localStorage: save "ru"

@@ -1,6 +1,0 @@
-classDiagram
-  class LanguageManager{+pickLang() +load(lang) +setLang(lang)}
-  class ContactForm{+validate() +buildMailto()}
-  class SafeStorage{+safeGet() +safeSet()}
-  LanguageManager --> SafeStorage
-  ContactForm ..> LanguageManager : localized errors
