@@ -1,4 +1,5 @@
-:root{--bg:#fff;--fg:#1b1f24;--muted:#5b6570;--accent:#0b5fff;--card:#f3f5f8;--line:#d9dee5}
+:root{--bg:#fff;--fg:#1b1f24;--muted:#5b6570;--accent:#0b5fff;--card:#f3f5f8;--line:#d9dee5;--err:#c62828}
+@media (prefers-color-scheme:dark){:root{--bg:#10141a;--fg:#e8ecf1;--muted:#9aa5b1;--accent:#6ea2ff;--card:#1a2029;--line:#2b3440;--err:#ff8a80}}
 @media (prefers-color-scheme:dark){:root{--bg:#10141a;--fg:#e8ecf1;--muted:#9aa5b1;--accent:#6ea2ff;--card:#1a2029;--line:#2b3440}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:5rem}
@@ -24,7 +25,7 @@ section{padding:2rem 0;border-bottom:1px solid var(--line)}
 form{display:grid;gap:.4rem;max-width:32rem}
 input,textarea{padding:.6rem;font:inherit;border:1px solid var(--line);border-radius:.3rem;background:var(--bg);color:var(--fg)}
 form button{justify-self:start;padding:.6rem 1.2rem;font:inherit;background:var(--accent);color:#fff;border:0;border-radius:.3rem;cursor:pointer}
-.err{color:#c62828;min-height:1.2em;margin:0;font-size:.9rem}
+.err{color:var(--err);min-height:1.2em;margin:0;font-size:.9rem}
 footer{text-align:center;padding:1.5rem;color:var(--muted)}
 .reveal{animation:fade .6s ease both}
 @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}

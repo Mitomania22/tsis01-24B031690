@@ -64,7 +64,7 @@ function bindForm() {
       document.getElementById('e-' + k).textContent = bad[k] ? (dict['err_' + k] || '') : '';
     }
     if (Object.values(bad).some(Boolean)) return;
-    const body = encodeURIComponent(`${v.msg}\n\n— ${v.name} (${v.email})`);
+    const body = encodeURIComponent(`${v.msg}\n\n- ${v.name} (${v.email})`);
     location.href = `mailto:${TO}?subject=${encodeURIComponent('Website message')}&body=${body}`;
   });
 }
