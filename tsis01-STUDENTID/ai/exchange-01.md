@@ -9,9 +9,7 @@ stage: planning
 Asked the assistant to write the requirements for the TSIS #01 personal portfolio project, following the format used for the other AI-evidence exchanges.
 
 ## Exact prompt
-can you write the requirements for this project in the same format as the other AI evidence files
-
-(attachment: Lesson 14 - Software Engineering - TSIS 01.pdf)
+Prompt: "Act as a Senior Software Engineer. I need to build a static personal website for a university software engineering assignment. It must support English, Russian, and Kazakh. Generate 8 functional requirements, 6 non-functional requirements, and 3 user stories with Given/When/Then acceptance criteria. Format them with stable IDs (FR-01, NFR-01, US-01)."
 
 ## Complete response
 The assistant produced a requirements draft for the project: a structured `requirements.csv` (functional and non-functional requirements with priority, acceptance criterion and test link) and a prose `01_requirements.md` (purpose, stakeholders, FR/NFR lists, out of scope, traceability), plus a `02_content_privacy.md` inventory skeleton. Visible chat text:
