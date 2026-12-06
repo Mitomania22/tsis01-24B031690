@@ -1,0 +1,17 @@
+{
+"title":"[Your Name] — Personal Website","desc":"Software Engineering student at KBTU: education, projects, interests and plans.",
+"skip":"Skip to content","nav_edu":"Education","nav_work":"Projects","nav_int":"Interests","nav_plans":"Plans","nav_contact":"Contact",
+"photo_alt":"Portrait of [Your Name]","hero_hi":"Hi, I'm [Your Name]","hero_role":"Software Engineering student at KBTU",
+"hero_intro":"[2–3 true sentences about who you are and what you are learning.]",
+"edu_h":"Education","edu_uni":"University: Kazakh-British Technical University (KBTU)","edu_major":"Major: [Your major]","edu_school":"Previous school: [School name]",
+"edu_subjects_h":"Completed subjects","edu_subjects":"[Subject 1]|[Subject 2]|[Subject 3]",
+"work_h":"Projects","work_1_t":"[Project 1]","work_1_d":"[What it does, what you built.]","work_2_t":"[Project 2]","work_2_d":"[What it does, what you built.]",
+"int_h":"Interests and activities","int_hobbies_h":"Hobbies","int_hobbies":"[Hobby 1]|[Hobby 2]",
+"int_ach_h":"Achievements","int_ach":"[True achievement 1]|[True achievement 2]","int_extra_h":"Extracurricular activities","int_extra":"[Club or activity]",
+"plans_h":"Future plans","plans_p":"[Study and career plans.]",
+"contact_h":"Contact","contact_p":"Write to me using the form; it opens your email app. I never publish my phone or address.",
+"f_name":"Name","f_email":"Your email","f_msg":"Message","f_send":"Send",
+"err_name":"Please enter your name (at least 2 characters).","err_email":"Please enter a valid email address.","err_msg":"Message must be at least 10 characters.",
+"privacy_h":"Privacy statement","privacy_p":"This site stores only your language choice in your browser. The contact form sends nothing to a server. No tracking or cookies are used.",
+"footer":"© 2026 [Your Name]. Built with AI assistance and reviewed by the author."
+}

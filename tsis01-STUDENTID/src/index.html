@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Website</title>
+  <meta name="description" content="Personal website">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home">[Your Name]</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="#education" data-i18n="nav_edu">Education</a></li>
+        <li><a href="#work" data-i18n="nav_work">Projects</a></li>
+        <li><a href="#interests" data-i18n="nav_int">Interests</a></li>
+        <li><a href="#plans" data-i18n="nav_plans">Plans</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk">KK</button>
+      <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru">RU</button>
+      <button type="button" data-testid="lang-en" data-lang="en" lang="en">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero reveal" data-section="intro">
+      <img src="img/photo.svg" alt="Portrait placeholder" width="160" height="160" data-i18n-alt="photo_alt">
+      <div>
+        <h1 data-i18n="hero_hi">Hi, I'm [Your Name]</h1>
+        <p class="role" data-i18n="hero_role">Software Engineering student</p>
+        <p data-i18n="hero_intro">Short introduction.</p>
+      </div>
+    </section>
+
+    <section id="education" class="reveal" data-section="education">
+      <h2 data-i18n="edu_h">Education</h2>
+      <ul class="facts">
+        <li data-i18n="edu_uni">KBTU</li>
+        <li data-i18n="edu_major">Major</li>
+        <li data-i18n="edu_school">High school</li>
+      </ul>
+      <div data-section="subjects">
+        <h3 data-i18n="edu_subjects_h">Completed subjects</h3>
+        <ul class="chips" data-i18n-list="edu_subjects"></ul>
+      </div>
+    </section>
+
+    <section id="work" class="reveal" data-section="projects">
+      <h2 data-i18n="work_h">Projects</h2>
+      <div class="cards">
+        <article><h3 data-i18n="work_1_t"></h3><p data-i18n="work_1_d"></p></article>
+        <article><h3 data-i18n="work_2_t"></h3><p data-i18n="work_2_d"></p></article>
+      </div>
+    </section>
+
+    <section id="interests" class="reveal" data-section="activities">
+      <h2 data-i18n="int_h">Interests</h2>
+      <h3 data-i18n="int_hobbies_h">Hobbies</h3><ul data-i18n-list="int_hobbies"></ul>
+      <h3 data-i18n="int_ach_h">Achievements</h3><ul data-i18n-list="int_ach"></ul>
+      <h3 data-i18n="int_extra_h">Extracurricular</h3><ul data-i18n-list="int_extra"></ul>
+    </section>
+
+    <section id="plans" class="reveal" data-section="plans">
+      <h2 data-i18n="plans_h">Future plans</h2>
+      <p data-i18n="plans_p"></p>
+    </section>
+
+    <section id="contact" class="reveal" data-section="contact">
+      <h2 data-i18n="contact_h">Contact</h2>
+      <p data-i18n="contact_p"></p>
+      <form id="contact-form" novalidate>
+        <label for="f-name" data-i18n="f_name">Name</label>
+        <input id="f-name" name="name" autocomplete="name" aria-describedby="e-name">
+        <p class="err" id="e-name" role="alert"></p>
+        <label for="f-email" data-i18n="f_email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="e-email">
+        <p class="err" id="e-email" role="alert"></p>
+        <label for="f-msg" data-i18n="f_msg">Message</label>
+        <textarea id="f-msg" name="msg" rows="4" aria-describedby="e-msg"></textarea>
+        <p class="err" id="e-msg" role="alert"></p>
+        <button type="submit" data-i18n="f_send">Send</button>
+      </form>
+    </section>
+
+    <section id="privacy" class="reveal" data-section="privacy">
+      <h2 data-i18n="privacy_h">Privacy</h2>
+      <p data-i18n="privacy_p"></p>
+    </section>
+  </main>
+
+  <footer><p data-i18n="footer">© 2026</p></footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
