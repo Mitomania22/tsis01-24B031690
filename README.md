@@ -1,7 +1,7 @@
 # Personal Portfolio — TSIS #01
 
 A static, three-language (Kazakh / Russian / English) personal portfolio for
-Insar, His programme, Information Systems, KBTU. No build step,
+Batyrgeldi Insar, his programme, Information Systems, KBTU. No build step,
 no backend, deployable to InfinityFree.
 
 Live site: (https://aboutmeproject.42web.io/?lang=en)
