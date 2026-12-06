@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Personal Portfolio — TSIS #01
 
 A static, three-language (Kazakh / Russian / English) personal portfolio for
