@@ -1,0 +1,27 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language (KK/RU/EN) on every main page,high,1
+FR-02,FR,,Site presents intro and education (KBTU major previous school),high,1
+FR-03,FR,,Site lists completed subjects,high,1
+FR-04,FR,,Site presents hobbies achievements and extracurricular activities,medium,1
+FR-05,FR,,Site presents projects,medium,1
+FR-06,FR,,Site presents future plans,medium,1
+FR-07,FR,,Contact form validates input with localized messages and opens mail client,high,2
+FR-08,FR,,Privacy statement is visible,high,2
+NFR-01,NFR,,Responsive layout works from 375 px to desktop without horizontal scroll,high,1
+NFR-02,NFR,,Accessibility: keyboard navigation visible focus alt text,high,2
+NFR-03,NFR,,Privacy: no private identifiers published,high,1
+NFR-04,NFR,,Security: HTTPS only no secrets input validated,high,2
+NFR-05,NFR,,Performance: page under 1 MB loads fast,medium,2
+NFR-06,NFR,,Maintainability: content separated in i18n JSON,medium,1
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh,high,1
+US-03,US,FR-02,As a recruiter I want to see the education details quickly,high,1
+US-04,US,FR-07,As a visitor I want to contact the author safely,high,2
+US-05,US,NFR-01,As a mobile visitor I want a readable layout on my phone,high,1
+US-06,US,FR-08,As a visitor I want to know what data the site collects,medium,2
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian and html lang is ru",high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then all text is Kazakh and html lang is kk",high,1
+AC-03,AC,US-03,"Given the home page, When I open the education section, Then KBTU major and previous school are shown",high,1
+AC-04,AC,US-04,"Given the contact form, When I submit invalid data, Then localized error messages appear",high,2
+AC-05,AC,US-05,"Given a 375 px screen, When I scroll the page, Then there is no horizontal scrolling",high,1
+AC-06,AC,US-06,"Given any language, When I open the privacy section, Then the privacy statement is shown in that language",medium,2

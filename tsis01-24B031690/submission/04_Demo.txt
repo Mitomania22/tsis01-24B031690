@@ -1,0 +1,4 @@
+URL: https://claude.ai/artifact/Uv9FfYKm5Fwrzo1n7BNKDd
+Commit: v1.2
+Test credentials: not required
+Known limitations:
